@@ -17,8 +17,7 @@ TypeScript + Playwright + Docker automation framework demonstrating production-g
 ├── fixtures/       # Custom Playwright fixtures (auth, API client)
 ├── tests/
 │   ├── e2e/        # UI flows (SauceDemo: login → cart → checkout)
-│   ├── api/        # API-only tests (Restful-Booker CRUD)
-│   └── visual/     # Visual regression tests
+│   └── api/        # API-only tests (Restful-Booker CRUD)
 ├── data/           # Static test data & type definitions
 └── docs/           # TEST-PLAN.md, TEST-STRATEGY.md, ADO-MAPPING.md
 ```

@@ -12,7 +12,7 @@
 - Validate end-to-end user journeys on SauceDemo (login, product selection, cart, checkout).
 - Validate CRUD operations and authentication on the Restful-Booker API.
 - Verify combined E2E flows where API state seeds UI tests.
-- Capture Core Web Vitals (LCP, CLS, FID) on key SauceDemo pages.
+- Capture Core Web Vitals (LCP, INP, CLS) on key SauceDemo pages.
 
 ---
 
@@ -26,7 +26,7 @@
 | API | Restful-Booker | Auth token, GET/POST/PUT/PATCH/DELETE bookings |
 | E2E (hybrid) | Both | API-seeded bookings verified via UI |
 | Visual regression | SauceDemo | Homepage, product page, cart, checkout |
-| Performance | SauceDemo | LCP, CLS, FID on login and inventory pages |
+| Performance | SauceDemo | LCP, INP, CLS on login and inventory pages |
 
 ### Out of Scope
 

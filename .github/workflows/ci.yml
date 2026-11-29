@@ -10,7 +10,7 @@
 #   3. test         — Playwright (Chromium, Firefox, WebKit, API) in parallel
 #
 # Project structure note:
-#   The git repo root is "SDET Prep/". The framework lives in the
+#   The framework lives in the
 #   "PlaywrightE2E/" subdirectory. Every step that touches project files
 #   uses `working-directory: PlaywrightE2E` so commands resolve correctly.
 #
