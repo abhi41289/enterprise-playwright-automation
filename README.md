@@ -20,7 +20,6 @@ This framework models production-grade test automation patterns for enterprise w
 | **Web UI** | [SauceDemo](https://www.saucedemo.com) | Playwright Chromium/Firefox/WebKit | Login, Product Catalog, Cart, Dynamic E2E Checkout Flow |
 | **REST API** | [Restful-Booker](https://restful-booker.herokuapp.com) | Playwright `APIRequestContext` | Token Auth, CRUD Booking Lifecycle, Payload Schema |
 | **Hybrid E2E** | SauceDemo + Restful-Booker | Unified Fixture Pipeline | Interleaved UI state verification backed by API setups |
-| **Performance** | SauceDemo Core Flows | Playwright + `web-vitals` injection | Core Web Vitals (LCP, FID, CLS) validation thresholds |
 
 ---
 
@@ -33,8 +32,7 @@ PlaywrightE2E/
 ├── fixtures/       # Composable Playwright fixtures (auth session, typed API client)
 ├── tests/
 │   ├── e2e/        # Full end-to-end UI user journeys
-│   ├── api/        # Standalone REST API regression & CRUD tests
-│   └── visual/     # Pixel-perfect visual regression testing
+│   └── api/        # Standalone REST API regression & CRUD tests
 ├── data/           # TestDataFactory & strongly-typed test definitions
 └── docs/           # Formal QA Documentation (TEST-PLAN.md, TEST-STRATEGY.md)
 ```
@@ -123,6 +121,13 @@ docker run --rm -v $(pwd)/playwright-report:/app/playwright-report playwright-fr
 - **TypeScript Strict Mode**: Zero `any` policy with strict compile-time checks (`npm run type-check`).
 - **ESLint & Prettier**: Automated linting and formatting compliance (`npm run validate`).
 - **Shift-Left Quality Gates**: Pre-commit hooks and GitHub Actions workflows executing across PR branches.
+
+---
+
+## 🗺️ Roadmap
+
+- Visual regression tests (`@visual`) for the homepage, product, cart and checkout pages
+- Core Web Vitals checks (LCP, INP, CLS) on the login and inventory pages using `web-vitals`
 
 ---
 
